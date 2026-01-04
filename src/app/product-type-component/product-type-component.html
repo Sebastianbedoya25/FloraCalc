@@ -1,0 +1,73 @@
+<div class="product-page">
+
+  <!-- Formulario inicial -->
+  <div *ngIf="showForm">
+    <h2>Seleccione Tipo de producto</h2>
+    <div class="select-group">
+      <label for="productType">¿Tipo de producto?</label>
+      <select id="productType" name="productType" [(ngModel)]="productType">
+        <option value="BQ">BQ</option>
+        <option value="CB">CB</option>
+      </select>
+    </div>
+
+    <h2>Seleccione el cliente</h2>
+    <div class="select-group">
+      <label for="clientType">¿Nombre del cliente?</label>
+      <select id="clientType" name="clientType" [(ngModel)]="clientType">
+        <option value="WALMART">WALMART</option>
+        <option value="COSTCO">COSTCO</option>
+        <option value="EXCLUSIVELY">EXCLUSIVELY</option>
+        <option value="INGLES">INGLES</option>
+        <option value="SPROUT">SPROUT</option>
+        <option value="SUP-WALMART">SUP-WALMART</option>
+      </select>
+    </div>
+
+    <div class="actions">
+      <button type="button" class="btn" (click)="onBack()">Volver</button>
+      <button type="button" class="btn primary" (click)="onContinue()">Continuar</button>
+    </div>
+  </div>
+
+  <!-- Tabla de resultados -->
+  <div *ngIf="!showForm && result">
+    <h2>Resultados del cálculo</h2>
+
+    <table class="result-table">
+      <thead>
+        <tr>
+          <th>Nivel</th>
+          <th>Rendimiento (Tallos/h)</th>
+          <th>Rendimiento colaborador (Tallos)</th>
+          <th>Tiempo total (s) BQ</th>
+          <th>Tiempo Total (h)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr *ngFor="let nivel of [1,2,3]">
+          <td>{{ nivel }}</td>
+          <td>{{ result.rendimientoPorHoraPorNivel[nivel] | number:'1.2-2' }}</td>
+          <td>{{ result.rendimientoColaboradorPorNivel[nivel] | number:'1.2-2' }}</td>
+          <td>{{ result.tiempoBQPorNivel[nivel] | number:'1.2-2' }}</td>
+          <td>{{ result.tiempoTotalConSuplementosPorNivel[nivel] | number:'1.2-3' }}</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h3>Total mesas: {{ result.totalMesas | number:'1.3-3' }}</h3>
+    <h3>Rendimiento por hora: {{ result.rendimientoPorHora | number:'1.0-0' }}</h3>
+    <h3>Total ramos: {{ result.totalRamos | number:'1.0-0' }}</h3>
+    <h3>Tallos por mesa: {{ result.tallosPorMesa | number:'1.0-0' }}</h3>
+    <h3>
+      Tiempo total:
+      {{ formatHoursToHMS(result.maxTiempoTotalConSuplementos) }}
+    </h3>
+
+
+    <div class="actions">
+      <button type="button" class="btn" (click)="showForm = true">Volver a selección</button>
+    </div>
+  </div>
+
+</div>

@@ -1,0 +1,676 @@
+{
+  "CB": {
+    "INGLES": {
+      "4": {
+        "1": {
+          "Bajar la flor x tallo": 0.3181481481481481,
+          "Lectura de la receta": 3.106666666666667,
+          "Marcar capuchon und s": 1.6314444444444447,
+          "Construcción producto x T": 2.1011458333333333,
+          "Corte ramo": 2.484575,
+          "Colocar doble caucho": 6.566666666666666,
+          "colocar caucho": 0.0,
+          "Colocar comida": 2.51045,
+          "Colocar capuchón": 6.7970749999999995,
+          "Ajustar caucho": 3.2579499999999997,
+          "Desplazamiento": 3.0917749999999997
+        },
+        "2": {
+          "Bajar la flor x tallo": 0.3744166666666666,
+          "Lectura de la receta": 3.5,
+          "Marcar capuchon und s": 1.810259259259259,
+          "Construcción producto x T": 2.5968916666666666,
+          "Corte ramo": 2.650558333333333,
+          "Colocar doble caucho": 8.136666666666665,
+          "colocar caucho": 0.0,
+          "Colocar comida": 2.704416666666667,
+          "Colocar capuchón": 7.831499999999999,
+          "Ajustar caucho": 3.6646666666666667,
+          "Desplazamiento": 3.442908333333333
+        },
+        "3": {
+          "Bajar la flor x tallo": 0.47552777777777777,
+          "Lectura de la receta": 4.946666666666666,
+          "Marcar capuchon und s": 2.3287777777777783,
+          "Construcción producto x T": 2.9902875000000004,
+          "Corte ramo": 3.37985,
+          "Colocar doble caucho": 9.833333333333334,
+          "colocar caucho": 0.0,
+          "Colocar comida": 2.8863083333333335,
+          "Colocar capuchón": 8.372383333333334,
+          "Ajustar caucho": 4.356008333333333,
+          "Desplazamiento": 3.6374499999999994
+        }
+      },
+      "5": {
+        "1": {
+          "Bajar la flor x tallo": 0.2516406546080965,
+          "Lectura de la receta": 3.2466666666666666,
+          "Marcar capuchon und s": 1.7658630490956073,
+          "Construcción producto x T": 2.060838333333333,
+          "Corte ramo": 2.2507416666666664,
+          "Colocar doble caucho": 6.829999999999999,
+          "colocar caucho": 0.0,
+          "Colocar comida": 2.4905166666666663,
+          "Colocar capuchón": 6.668275,
+          "Ajustar caucho": 3.7589666666666663,
+          "Desplazamiento": 2.9978583333333333
+        },
+        "2": {
+          "Bajar la flor x tallo": 0.36778518518518516,
+          "Lectura de la receta": 3.72,
+          "Marcar capuchon und s": 1.7544567901234567,
+          "Construcción producto x T": 2.536095,
+          "Corte ramo": 2.414616666666667,
+          "Colocar doble caucho": 8.47,
+          "colocar caucho": 0.0,
+          "Colocar comida": 2.5723583333333333,
+          "Colocar capuchón": 6.937375,
+          "Ajustar caucho": 4.116425,
+          "Desplazamiento": 3.0199
+        },
+        "3": {
+          "Bajar la flor x tallo": 0.48189382716049384,
+          "Lectura de la receta": 4.793333333333334,
+          "Marcar capuchon und s": 2.2245555555555554,
+          "Construcción producto x T": 3.3007683333333326,
+          "Corte ramo": 2.8546833333333335,
+          "Colocar doble caucho": 9.78,
+          "colocar caucho": 0.0,
+          "Colocar comida": 3.2604416666666665,
+          "Colocar capuchón": 7.248641666666667,
+          "Ajustar caucho": 4.4351666666666665,
+          "Desplazamiento": 3.574008333333333
+        }
+      }
+    },
+    "WALMART": {
+      "6": {
+        "1": {
+          "Bajar la flor x tallo": 0.38710873015873015,
+          "Lectura de la receta": 6.755,
+          "Marcar capuchon und s": 1.5475785714285715,
+          "Construcción producto x T": 2.2595247916666663,
+          "Corte ramo": 2.3644574999999994,
+          "Colocar doble caucho": 0.0,
+          "colocar caucho": 3.79577625,
+          "Colocar comida": 2.6550241666666663,
+          "Colocar capuchón": 5.116924999999999,
+          "Ajustar caucho": 2.737,
+          "Desplazamiento": 3.1950833333333333
+        },
+        "2": {
+          "Bajar la flor x tallo": 0.39111184597295706,
+          "Lectura de la receta": 6.043333333333333,
+          "Marcar capuchon und s": 1.9769526748971193,
+          "Construcción producto x T": 2.3404544444444446,
+          "Corte ramo": 2.700775,
+          "Colocar doble caucho": 0.0,
+          "colocar caucho": 3.9426024999999996,
+          "Colocar comida": 2.8353249999999997,
+          "Colocar capuchón": 6.322738333333333,
+          "Ajustar caucho": 3.7501691666666663,
+          "Desplazamiento": 3.2668337499999995
+        },
+        "3": {
+          "Bajar la flor x tallo": 0.5178333333333334,
+          "Lectura de la receta": 10.036666666666667,
+          "Marcar capuchon und s": 2.296809523809524,
+          "Construcción producto x T": 4.106777777777777,
+          "Corte ramo": 2.8221958333333332,
+          "Colocar doble caucho": 0.0,
+          "colocar caucho": 4.834408333333333,
+          "Colocar comida": 2.916208333333333,
+          "Colocar capuchón": 7.774,
+          "Ajustar caucho": 3.4413749999999994,
+          "Desplazamiento": 3.3722599999999994
+        }
+      },
+      "7": {
+        "1": {
+          "Bajar la flor x tallo": 0.32056326530612245,
+          "Lectura de la receta": 8.412,
+          "Marcar capuchon und s": 1.1556428571428572,
+          "Construcción producto x T": 1.9537645714285712,
+          "Corte ramo": 2.2903860000000003,
+          "Colocar doble caucho": 0.0,
+          "colocar caucho": 2.5360375,
+          "Colocar comida": 1.860125,
+          "Colocar capuchón": 3.6311249999999995,
+          "Ajustar caucho": 2.2887874999999998,
+          "Desplazamiento": 2.557025
+        },
+        "2": {
+          "Bajar la flor x tallo": 0.3531496598639456,
+          "Lectura de la receta": 10.93,
+          "Marcar capuchon und s": 1.35105,
+          "Construcción producto x T": 2.280491071428571,
+          "Corte ramo": 2.3816499999999996,
+          "Colocar doble caucho": 0.0,
+          "colocar caucho": 3.199438,
+          "Colocar comida": 1.9023874999999997,
+          "Colocar capuchón": 4.383661999999999,
+          "Ajustar caucho": 2.600081,
+          "Desplazamiento": 3.041347499999999
+        },
+        "3": {
+          "Bajar la flor x tallo": 0.4485204081632653,
+          "Lectura de la receta": 15.08,
+          "Marcar capuchon und s": 1.5052857142857141,
+          "Construcción producto x T": 2.3077186904761904,
+          "Corte ramo": 2.510603333333333,
+          "Colocar doble caucho": 0.0,
+          "colocar caucho": 3.2769441666666665,
+          "Colocar comida": 2.285184166666666,
+          "Colocar capuchón": 5.472428333333333,
+          "Ajustar caucho": 2.844774166666666,
+          "Desplazamiento": 3.416144
+        }
+      },
+      "13": {
+        "1": {
+          "Bajar la flor x tallo": 0.41832820512820507,
+          "Lectura de la receta": 8.863,
+          "Marcar capuchon und s": 1.511111111111111,
+          "Construcción producto x T": 2.0153867948717945,
+          "Corte ramo": 2.2484800000000003,
+          "Colocar doble caucho": 0.0,
+          "colocar caucho": 3.4660233333333323,
+          "Colocar comida": 2.1971516666666666,
+          "Colocar capuchón": 5.206701666666667,
+          "Ajustar caucho": 2.9749733333333332,
+          "Desplazamiento": 5.230337999999999
+        },
+        "2": {
+          "Bajar la flor x tallo": 0.7362393162393163,
+          "Lectura de la receta": 13.219999999999999,
+          "Marcar capuchon und s": 2.0148,
+          "Construcción producto x T": 3.1919594615384614,
+          "Corte ramo": 2.712068,
+          "Colocar doble caucho": 0.0,
+          "colocar caucho": 4.383432000000001,
+          "Colocar comida": 2.9786149999999996,
+          "Colocar capuchón": 6.471026999999999,
+          "Ajustar caucho": 3.638738,
+          "Desplazamiento": 3.6784283333333327
+        },
+        "3": {
+          "Bajar la flor x tallo": 0.47826153846153846,
+          "Lectura de la receta": 11.568000000000001,
+          "Marcar capuchon und s": 2.292466666666667,
+          "Construcción producto x T": 3.4170250769230774,
+          "Corte ramo": 2.9633429999999996,
+          "Colocar doble caucho": 0.0,
+          "colocar caucho": 4.479675499999999,
+          "Colocar comida": 3.0031559999999997,
+          "Colocar capuchón": 6.9302335,
+          "Ajustar caucho": 3.8097429999999997,
+          "Desplazamiento": 5.0485
+        }
+      }
+    },
+    "COSTCO": {
+      "12": {
+        "1": {
+          "Bajar la flor x tallo": 0.436655753968254,
+          "Lectura de la receta": 5.8066666666666675,
+          "Marcar capuchon und s": 2.198111111111111,
+          "Construcción producto x T": 2.7196381944444443,
+          "Corte ramo": 3.1747666666666663,
+          "Colocar doble caucho": 0.0,
+          "colocar caucho": 4.159703333333333,
+          "Colocar comida": 2.3298233333333336,
+          "Colocar capuchón": 6.344281666666666,
+          "Ajustar caucho": 3.603333333333333,
+          "Desplazamiento": 3.8901624999999997
+        },
+        "2": {
+          "Bajar la flor x tallo": 0.49094444444444446,
+          "Lectura de la receta": 4.575,
+          "Marcar capuchon und s": 2.7704732142857145,
+          "Construcción producto x T": 3.393963854166666,
+          "Corte ramo": 3.247868333333333,
+          "Colocar doble caucho": 0.0,
+          "colocar caucho": 4.6531875,
+          "Colocar comida": 2.8299583333333334,
+          "Colocar capuchón": 7.248622500000001,
+          "Ajustar caucho": 3.7665374999999996,
+          "Desplazamiento": 3.9448833333333333
+        },
+        "3": {
+          "Bajar la flor x tallo": 0.5619513888888888,
+          "Lectura de la receta": 13.676666666666668,
+          "Marcar capuchon und s": 2.747777777777778,
+          "Construcción producto x T": 4.257929305555556,
+          "Corte ramo": 3.4500287499999995,
+          "Colocar doble caucho": 0.0,
+          "colocar caucho": 5.910233333333333,
+          "Colocar comida": 3.19079,
+          "Colocar capuchón": 7.750616666666666,
+          "Ajustar caucho": 3.5682966666666665,
+          "Desplazamiento": 4.622233333333333
+        }
+      },
+      "13": {
+        "1": {
+          "Bajar la flor x tallo": 0.509892773892774,
+          "Lectura de la receta": 10.94,
+          "Marcar capuchon und s": 2.1631666666666667,
+          "Construcción producto x T": 2.359189615384615,
+          "Corte ramo": 2.859705,
+          "Colocar doble caucho": 0.0,
+          "colocar caucho": 3.9284,
+          "Colocar comida": 2.3540499999999995,
+          "Colocar capuchón": 6.1039699999999995,
+          "Ajustar caucho": 2.907314999999999,
+          "Desplazamiento": 3.3139933333333325
+        },
+        "2": {
+          "Bajar la flor x tallo": 0.5150897435897436,
+          "Lectura de la receta": 8.836666666666666,
+          "Marcar capuchon und s": 2.208257575757576,
+          "Construcción producto x T": 2.3414884615384612,
+          "Corte ramo": 2.8937833333333334,
+          "Colocar doble caucho": 0.0,
+          "colocar caucho": 3.9370249999999998,
+          "Colocar comida": 2.7504166666666663,
+          "Colocar capuchón": 7.277583333333332,
+          "Ajustar caucho": 3.3634816666666665,
+          "Desplazamiento": 4.09538
+        },
+        "3": {
+          "Bajar la flor x tallo": 0.5838974358974359,
+          "Lectura de la receta": 11.546666666666667,
+          "Marcar capuchon und s": 2.6031666666666666,
+          "Construcción producto x T": 3.09616858974359,
+          "Corte ramo": 3.5730116666666665,
+          "Colocar doble caucho": 0.0,
+          "colocar caucho": 4.403733333333332,
+          "Colocar comida": 3.197651666666667,
+          "Colocar capuchón": 7.790483333333332,
+          "Ajustar caucho": 3.9103833333333333,
+          "Desplazamiento": 3.5326083333333336
+        }
+      },
+      "15": {
+        "1": {
+          "Bajar la flor x tallo": 0.45753888888888894,
+          "Lectura de la receta": 13.386666666666665,
+          "Marcar capuchon und s": 1.9391666666666667,
+          "Construcción producto x T": 2.6258077777777777,
+          "Corte ramo": 2.593058333333333,
+          "Colocar doble caucho": 0.0,
+          "colocar caucho": 2.86787,
+          "Colocar comida": 2.389508333333333,
+          "Colocar capuchón": 6.337841666666666,
+          "Ajustar caucho": 3.0750999999999995,
+          "Desplazamiento": 3.5943249999999995
+        },
+        "2": {
+          "Bajar la flor x tallo": 0.5166666666666667,
+          "Lectura de la receta": 10.456666666666665,
+          "Marcar capuchon und s": 1.9325833333333335,
+          "Construcción producto x T": 3.136326,
+          "Corte ramo": 2.7289116666666664,
+          "Colocar doble caucho": 0.0,
+          "colocar caucho": 4.9694183333333335,
+          "Colocar comida": 2.42144,
+          "Colocar capuchón": 6.662946666666666,
+          "Ajustar caucho": 3.182586666666666,
+          "Desplazamiento": 4.283711666666667
+        },
+        "3": {
+          "Bajar la flor x tallo": 0.6818555555555555,
+          "Lectura de la receta": 11.813333333333333,
+          "Marcar capuchon und s": 2.025916666666667,
+          "Construcción producto x T": 3.0384584444444442,
+          "Corte ramo": 2.67122,
+          "Colocar doble caucho": 0.0,
+          "colocar caucho": 5.011316666666667,
+          "Colocar comida": 2.03366,
+          "Colocar capuchón": 8.49873,
+          "Ajustar caucho": 4.280376666666666,
+          "Desplazamiento": 4.48201
+        }
+      }
+    },
+    "SPROUT": {
+      "14": {
+        "1": {
+          "Bajar la flor x tallo": 0.4793928571428572,
+          "Lectura de la receta": 20.176666666666666,
+          "Marcar capuchon und s": 1.509710144927536,
+          "Construcción producto x T": 2.809726547619047,
+          "Corte ramo": 2.670913333333333,
+          "Colocar doble caucho": 0.0,
+          "colocar caucho": 4.354206666666666,
+          "Colocar comida": 3.310121666666666,
+          "Colocar capuchón": 6.961486666666666,
+          "Ajustar caucho": 3.1889116666666664,
+          "Desplazamiento": 3.3602233333333333
+        },
+        "2": {
+          "Bajar la flor x tallo": 0.5646376811594203,
+          "Lectura de la receta": 20.163333333333338,
+          "Marcar capuchon und s": 2.6065217391304345,
+          "Construcción producto x T": 3.7285245238095235,
+          "Corte ramo": 3.4148099999999997,
+          "Colocar doble caucho": 0.0,
+          "colocar caucho": 4.2220716666666664,
+          "Colocar comida": 3.2286633333333334,
+          "Colocar capuchón": 8.603763333333333,
+          "Ajustar caucho": 4.311733333333334,
+          "Desplazamiento": 4.7052249999999995
+        },
+        "3": {
+          "Bajar la flor x tallo": 0.6704347826086957,
+          "Lectura de la receta": 29.673333333333332,
+          "Marcar capuchon und s": 2.1470000000000002,
+          "Construcción producto x T": 4.512175595238095,
+          "Corte ramo": 3.750035,
+          "Colocar doble caucho": 0.0,
+          "colocar caucho": 5.437314999999999,
+          "Colocar comida": 5.199725,
+          "Colocar capuchón": 9.381968333333331,
+          "Ajustar caucho": 4.761613333333333,
+          "Desplazamiento": 4.6060566666666665
+        }
+      }
+    }
+  },
+  "BQ": {
+    "EXCLUSIVELY": {
+      "6": {
+        "1": {
+          "Bajar la flor x tallo": 0.42524999999999996,
+          "Lectura de la receta": 8.270000000000001,
+          "Marcar capuchon und s": 1.3851666666666667,
+          "Construcción producto x T": 2.5118875,
+          "Corte ramo": 2.430908333333333,
+          "Colocar doble caucho": 0.0,
+          "colocar caucho": 4.254425,
+          "Colocar comida": 2.7876,
+          "Colocar capuchón": 5.299008333333333,
+          "Ajustar caucho": 3.1548333333333325,
+          "Desplazamiento": 2.180783333333333
+        },
+        "2": {
+          "Bajar la flor x tallo": 0.5893888888888889,
+          "Lectura de la receta": 13.37,
+          "Marcar capuchon und s": 1.8285416666666665,
+          "Construcción producto x T": 3.038395833333333,
+          "Corte ramo": 3.16365,
+          "Colocar doble caucho": 0.0,
+          "colocar caucho": 4.490175,
+          "Colocar comida": 3.3865583333333333,
+          "Colocar capuchón": 8.051916666666665,
+          "Ajustar caucho": 4.251933333333334,
+          "Desplazamiento": 3.4404166666666662
+        },
+        "3": {
+          "Bajar la flor x tallo": 0.6525347222222223,
+          "Lectura de la receta": 15.14,
+          "Marcar capuchon und s": 2.4408333333333334,
+          "Construcción producto x T": 4.1379874999999995,
+          "Corte ramo": 3.005333333333333,
+          "Colocar doble caucho": 0.0,
+          "colocar caucho": 5.006716666666667,
+          "Colocar comida": 3.007633333333333,
+          "Colocar capuchón": 9.145183333333334,
+          "Ajustar caucho": 4.333775,
+          "Desplazamiento": 4.1741166666666665
+        }
+      },
+      "8": {
+        "1": {
+          "Bajar la flor x tallo": 0.41040277777777784,
+          "Lectura de la receta": 9.909999999999998,
+          "Marcar capuchon und s": 1.1452777777777776,
+          "Construcción producto x T": 2.5598281249999997,
+          "Corte ramo": 2.7350833333333333,
+          "Colocar doble caucho": 0.0,
+          "colocar caucho": 4.211683333333333,
+          "Colocar comida": 2.836283333333333,
+          "Colocar capuchón": 6.534261666666667,
+          "Ajustar caucho": 2.8786416666666663,
+          "Desplazamiento": 2.9088100000000003
+        },
+        "2": {
+          "Bajar la flor x tallo": 0.4880277777777777,
+          "Lectura de la receta": 14.71,
+          "Marcar capuchon und s": 2.010388888888889,
+          "Construcción producto x T": 2.7953289583333336,
+          "Corte ramo": 2.2699849999999997,
+          "Colocar doble caucho": 0.0,
+          "colocar caucho": 4.651979999999999,
+          "Colocar comida": 2.9664249999999996,
+          "Colocar capuchón": 6.90759,
+          "Ajustar caucho": 3.233685,
+          "Desplazamiento": 3.3633666666666664
+        },
+        "3": {
+          "Bajar la flor x tallo": 0.6036180555555556,
+          "Lectura de la receta": 17.456666666666667,
+          "Marcar capuchon und s": 2.606777777777778,
+          "Construcción producto x T": 3.2667475000000006,
+          "Corte ramo": 3.189103333333333,
+          "Colocar doble caucho": 0.0,
+          "colocar caucho": 4.079126666666666,
+          "Colocar comida": 2.726803333333333,
+          "Colocar capuchón": 8.642825,
+          "Ajustar caucho": 3.7303699999999993,
+          "Desplazamiento": 3.439343333333333
+        }
+      },
+      "12": {
+        "1": {
+          "Bajar la flor x tallo": 0.3991481481481482,
+          "Lectura de la receta": 7.786666666666666,
+          "Marcar capuchon und s": 1.522888888888889,
+          "Construcción producto x T": 2.0172341666666664,
+          "Corte ramo": 3.180478333333333,
+          "Colocar doble caucho": 0.0,
+          "colocar caucho": 3.8907949999999993,
+          "Colocar comida": 2.156978333333333,
+          "Colocar capuchón": 5.570485000000001,
+          "Ajustar caucho": 2.679576666666666,
+          "Desplazamiento": 2.6897349999999993
+        },
+        "2": {
+          "Bajar la flor x tallo": 0.5416458333333333,
+          "Lectura de la receta": 13.517499999999998,
+          "Marcar capuchon und s": 2.3365833333333335,
+          "Construcción producto x T": 2.578659375,
+          "Corte ramo": 3.29805625,
+          "Colocar doble caucho": 0.0,
+          "colocar caucho": 4.10995625,
+          "Colocar comida": 2.4756625,
+          "Colocar capuchón": 6.907043749999999,
+          "Ajustar caucho": 3.445975,
+          "Desplazamiento": 3.777893749999999
+        },
+        "3": {
+          "Bajar la flor x tallo": 0.7030069444444444,
+          "Lectura de la receta": 13.26,
+          "Marcar capuchon und s": 2.956,
+          "Construcción producto x T": 3.6019509375,
+          "Corte ramo": 3.2007662499999996,
+          "Colocar doble caucho": 0.0,
+          "colocar caucho": 5.376192499999999,
+          "Colocar comida": 2.7462574999999996,
+          "Colocar capuchón": 7.9854275,
+          "Ajustar caucho": 3.7139249999999997,
+          "Desplazamiento": 4.427758749999999
+        }
+      }
+    },
+    "WALMART": {
+      "11": {
+        "1": {
+          "Bajar la flor x tallo": 0.4200151515151515,
+          "Lectura de la receta": 14.62,
+          "Marcar capuchon und s": 1.5134999999999998,
+          "Construcción producto x T": 2.3096704545454543,
+          "Corte ramo": 2.59555,
+          "Colocar doble caucho": 0.0,
+          "colocar caucho": 4.122558333333333,
+          "Colocar comida": 2.3392916666666665,
+          "Colocar capuchón": 5.545108333333332,
+          "Ajustar caucho": 3.3781249999999994,
+          "Desplazamiento": 3.0308249999999997
+        },
+        "2": {
+          "Bajar la flor x tallo": 0.6330795454545455,
+          "Lectura de la receta": 10.1725,
+          "Marcar capuchon und s": 1.9741875000000002,
+          "Construcción producto x T": 2.8220529545454545,
+          "Corte ramo": 2.88681625,
+          "Colocar doble caucho": 0.0,
+          "colocar caucho": 4.388975,
+          "Colocar comida": 2.4735637499999994,
+          "Colocar capuchón": 6.2094825,
+          "Ajustar caucho": 3.6680975,
+          "Desplazamiento": 4.246978749999999
+        },
+        "3": {
+          "Bajar la flor x tallo": 0.647875,
+          "Lectura de la receta": 25.790000000000003,
+          "Marcar capuchon und s": 1.552,
+          "Construcción producto x T": 4.063917045454545,
+          "Corte ramo": 3.1843499999999993,
+          "Colocar doble caucho": 0.0,
+          "colocar caucho": 4.5422125,
+          "Colocar comida": 2.8359,
+          "Colocar capuchón": 8.442725,
+          "Ajustar caucho": 3.9269624999999992,
+          "Desplazamiento": 4.5933874999999995
+        }
+      },
+      "12": {
+        "1": {
+          "Bajar la flor x tallo": 0.3173738425925926,
+          "Lectura de la receta": 17.096666666666668,
+          "Marcar capuchon und s": 1.6796018518518518,
+          "Construcción producto x T": 3.199887777777777,
+          "Corte ramo": 2.813973333333333,
+          "Colocar doble caucho": 0.0,
+          "colocar caucho": 4.573281666666667,
+          "Colocar comida": 2.4392138888888883,
+          "Colocar capuchón": 5.766892222222221,
+          "Ajustar caucho": 3.271609444444444,
+          "Desplazamiento": 4.481639444444444
+        },
+        "2": {
+          "Bajar la flor x tallo": 0.3044598214285714,
+          "Lectura de la receta": 19.03857142857143,
+          "Marcar capuchon und s": 1.6218888888888887,
+          "Construcción producto x T": 3.847141547619047,
+          "Corte ramo": 3.190280714285714,
+          "Colocar doble caucho": 0.0,
+          "colocar caucho": 4.4319685714285715,
+          "Colocar comida": 2.969513571428571,
+          "Colocar capuchón": 7.574787142857143,
+          "Ajustar caucho": 4.147754285714285,
+          "Desplazamiento": 4.64471857142857
+        },
+        "3": {
+          "Bajar la flor x tallo": 0.3901150173611111,
+          "Lectura de la receta": 21.7125,
+          "Marcar capuchon und s": 2.2609340277777776,
+          "Construcción producto x T": 4.152917135416666,
+          "Corte ramo": 3.363419375,
+          "Colocar doble caucho": 0.0,
+          "colocar caucho": 4.59732625,
+          "Colocar comida": 3.2646631249999998,
+          "Colocar capuchón": 7.10817875,
+          "Ajustar caucho": 3.7554687499999995,
+          "Desplazamiento": 4.46036125
+        }
+      }
+    },
+    "SUP-WALMART": {
+      "17": {
+        "1": {
+          "Bajar la flor x tallo": 0.46388888888888885,
+          "Lectura de la receta": 16.0125,
+          "Marcar capuchon und s": 1.5931666666666668,
+          "Construcción producto x T": 2.7807507352941174,
+          "Corte ramo": 2.8278499999999993,
+          "Colocar doble caucho": 0.0,
+          "colocar caucho": 3.6163666666666665,
+          "Colocar comida": 2.5771499999999996,
+          "Colocar capuchón": 5.97813125,
+          "Ajustar caucho": 3.3742437499999998,
+          "Desplazamiento": 3.8171375
+        },
+        "2": {
+          "Bajar la flor x tallo": 0.4817156862745098,
+          "Lectura de la receta": 18.655,
+          "Marcar capuchon und s": 1.3981666666666666,
+          "Construcción producto x T": 2.8147433823529413,
+          "Corte ramo": 3.0549749999999998,
+          "Colocar doble caucho": 0.0,
+          "colocar caucho": 4.377475,
+          "Colocar comida": 2.4808375,
+          "Colocar capuchón": 6.533725,
+          "Ajustar caucho": 3.5008874999999997,
+          "Desplazamiento": 4.357349999999999
+        },
+        "3": {
+          "Bajar la flor x tallo": 0.5791323529411765,
+          "Lectura de la receta": 12.08,
+          "Marcar capuchon und s": 1.8950000000000002,
+          "Construcción producto x T": 3.0284460784313723,
+          "Corte ramo": 3.3685416666666668,
+          "Colocar doble caucho": 0.0,
+          "colocar caucho": 5.03311875,
+          "Colocar comida": 2.6012999999999997,
+          "Colocar capuchón": 6.465491666666666,
+          "Ajustar caucho": 3.6882416666666664,
+          "Desplazamiento": 5.28525625
+        }
+      },
+      "28": {
+        "1": {
+          "Bajar la flor x tallo": 0.46082653061224493,
+          "Lectura de la receta": 36.83714285714285,
+          "Marcar capuchon und s": 2.0815714285714284,
+          "Construcción producto x T": 3.4874518622448973,
+          "Corte ramo": 4.048755714285714,
+          "Colocar doble caucho": 0.0,
+          "colocar caucho": 7.4391774999999996,
+          "Colocar comida": 2.9955199999999995,
+          "Colocar capuchón": 8.051182857142859,
+          "Ajustar caucho": 3.4252257142857134,
+          "Desplazamiento": 5.567297857142856
+        },
+        "2": {
+          "Bajar la flor x tallo": 0.5753601190476191,
+          "Lectura de la receta": 44.63666666666666,
+          "Marcar capuchon und s": 2.8216666666666668,
+          "Construcción producto x T": 3.894496220238095,
+          "Corte ramo": 4.061915,
+          "Colocar doble caucho": 0.0,
+          "colocar caucho": 7.8162707142857135,
+          "Colocar comida": 3.098176666666666,
+          "Colocar capuchón": 8.612235,
+          "Ajustar caucho": 4.730697499999999,
+          "Desplazamiento": 6.837880833333332
+        },
+        "3": {
+          "Bajar la flor x tallo": 0.5459540816326531,
+          "Lectura de la receta": 46.68142857142857,
+          "Marcar capuchon und s": 2.699071428571429,
+          "Construcción producto x T": 4.381913647959183,
+          "Corte ramo": 5.3351621428571425,
+          "Colocar doble caucho": 0.0,
+          "colocar caucho": 7.766738571428571,
+          "Colocar comida": 3.8170142857142855,
+          "Colocar capuchón": 9.99106857142857,
+          "Ajustar caucho": 4.764285714285713,
+          "Desplazamiento": 6.656035714285714
+        }
+      }
+    }
+  }
+}

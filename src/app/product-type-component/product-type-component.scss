@@ -1,0 +1,125 @@
+.product-page {
+  max-width: 640px;
+  margin: 20px auto;
+  padding: 18px;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 8px 24px rgba(2, 6, 23, 0.06);
+  font-family: Inter, system-ui, Arial;
+
+  h2 { margin-bottom: 12px; color: #063a50; }
+
+  .select-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 16px;
+
+    label { font-weight: 600; color: #084a5b; }
+    select {
+      padding: 10px 12px;
+      border-radius: 8px;
+      border: 1px solid #d7e6ec;
+      background: #fff;
+      font-size: 1rem;
+    }
+  }
+
+  .actions {
+    display: flex;
+    gap: 12px;
+    justify-content: flex-end;
+    margin-top: 6px;
+
+    .btn {
+      padding: 9px 14px;
+      border-radius: 8px;
+      border: none;
+      cursor: pointer;
+      background: #eef6fb;
+      color: #063a50;
+    }
+
+    .btn.primary {
+      background: linear-gradient(90deg,#06a0df,#036ea9);
+      color: #fff;
+      font-weight: 700;
+    }
+  }
+}
+
+.product-page {
+  max-width: 1000px;
+  margin: 20px auto;
+  font-family: Arial, sans-serif;
+
+  h2 {
+    margin-bottom: 10px;
+  }
+
+  .select-group {
+    margin-bottom: 15px;
+    display: flex;
+    flex-direction: column;
+
+    label {
+      font-weight: bold;
+      margin-bottom: 5px;
+    }
+
+    select {
+      padding: 5px 10px;
+      font-size: 14px;
+      border-radius: 4px;
+      border: 1px solid #ccc;
+    }
+  }
+
+  .actions {
+    margin-top: 15px;
+
+    .btn {
+      padding: 8px 16px;
+      border: none;
+      border-radius: 4px;
+      margin-right: 10px;
+      cursor: pointer;
+      font-size: 14px;
+
+      &.primary {
+        background-color: #007bff;
+        color: white;
+      }
+
+      &:hover {
+        opacity: 0.9;
+      }
+    }
+  }
+
+  .result-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+
+    th, td {
+      border: 1px solid #ccc;
+      padding: 8px 12px;
+      text-align: center;
+    }
+
+    th {
+      background-color: #f5f5f5;
+      font-weight: bold;
+    }
+
+    tbody tr:nth-child(even) {
+      background-color: #fafafa;
+    }
+  }
+
+  h3 {
+    margin-top: 15px;
+    color: #333;
+  }
+}
