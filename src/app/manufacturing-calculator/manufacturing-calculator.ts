@@ -16,10 +16,7 @@ export class ManufacturingCalculatorComponent {
   formData = {
     TotalTallos: 0,
     NumTallos: 0,
-    RamosPorReceta: 0,
-    MesaPorNivel1: 0,
-    MesaPorNivel2: 0,
-    MesaPorNivel3: 0
+    NumArmadores: 0,
   };
 
   onSubmit(): void {

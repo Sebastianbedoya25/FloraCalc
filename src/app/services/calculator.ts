@@ -2,15 +2,10 @@ import { Injectable } from '@angular/core';
 import teData from '../../assets/data/te-data.json';
 
 export interface CalculoParams {
-  totalTallos: number;
-  numTallosPorRamo: number;
-  ramosPorReceta: number;
-  mesasPorNivel: {
-    1: number;
-    2: number;
-    3: number;
-  };
-  producto: string;
+  TotalTallos: number;   // G2
+  NumTallos: number;     // G3
+  NumArmadores: number;  // G6
+  producto: string;      // "CB" o "BQ"
   cliente: string;
 }
 
@@ -22,151 +17,162 @@ export class CalculatorService {
   calcularOrden(params: CalculoParams) {
 
     const {
-      totalTallos,
-      numTallosPorRamo,
-      ramosPorReceta,
-      mesasPorNivel,
+      TotalTallos,
+      NumTallos,
+      NumArmadores,
       producto,
       cliente
     } = params;
 
-    // 1️⃣ Total de ramos
-    const totalRamos = totalTallos / numTallosPorRamo;
-
-    // 2️⃣ Total de mesas
-    const totalMesas = totalRamos / ramosPorReceta;
-
-    // 3️⃣ Tallos por mesa
-    const tallosPorMesa = numTallosPorRamo * ramosPorReceta;
-
-    // 4️⃣ Distribución por nivel
-    const tallosPorNivel: Record<number, number> = {
-      1: mesasPorNivel[1] * tallosPorMesa,
-      2: mesasPorNivel[2] * tallosPorMesa,
-      3: mesasPorNivel[3] * tallosPorMesa
-    };
-
-    const ramosPorNivel: Record<number, number> = {
-      1: tallosPorNivel[1] / numTallosPorRamo,
-      2: tallosPorNivel[2] / numTallosPorRamo,
-      3: tallosPorNivel[3] / numTallosPorRamo
-    };
-
-    // 5️⃣ Tiempo BQ por nivel (s / ramo)
-    const tiempoBQPorNivel: Record<number, number> = { 1: 0, 2: 0, 3: 0 };
-
-    // 6️⃣ Tiempo receta (s)
-    const tiempoRecetaPorNivel: Record<number, number> = { 1: 0, 2: 0, 3: 0 };
-
-    // 7️⃣ Tiempo receta (h)
-    const tiempoRecetaHorasPorNivel: Record<number, number> = { 1: 0, 2: 0, 3: 0 };
-
-    // 8️⃣ Rendimiento colaborador
-    const rendimientoColaboradorPorNivel: Record<number, number> = { 1: 0, 2: 0, 3: 0 };
-
-    // 9️⃣ Tiempo total con suplementos (h)
-    const tiempoTotalConSuplementosPorNivel: Record<number, number> = { 1: 0, 2: 0, 3: 0 };
-
-    // 🔟 Rendimiento por hora (tallos)
-    const rendimientoPorHoraPorNivel: Record<number, number> = { 1: 0, 2: 0, 3: 0 };
-
-    ([1, 2, 3] as const).forEach(nivel => {
-
-      // 🔹 Si mesasPorNivel es <= 0, saltamos este nivel
-      if (mesasPorNivel[nivel] <= 0) {
-        tiempoBQPorNivel[nivel] = 0;
-        tiempoRecetaPorNivel[nivel] = 0;
-        tiempoRecetaHorasPorNivel[nivel] = 0;
-        rendimientoColaboradorPorNivel[nivel] = 0;
-        tiempoTotalConSuplementosPorNivel[nivel] = 0;
-        rendimientoPorHoraPorNivel[nivel] = 0;
-        return; // ignorar este nivel
-      }
-
-      const dataNivel =
-        (teData as any)?.[producto]
-        ?.[cliente]
-        ?.[String(numTallosPorRamo)]
-        ?.[String(nivel)];
-
-      if (!dataNivel) {
-        throw new Error(`No hay datos para ${producto} - ${cliente} - ${numTallosPorRamo} - nivel ${nivel}`);
-      }
-
-      // 📘 Promedios desde JSON
-      const bajarFlorXTallo = dataNivel['Bajar la flor x tallo'];
-      const lecturaReceta = dataNivel['Lectura de la receta'];
-      const marcarCapuchon = dataNivel['Marcar capuchon und s'];
-      const construccionProductoXT = dataNivel['Construcción producto x T'];
-      const corteRamo = dataNivel['Corte ramo'];
-      const colocarDobleCaucho = dataNivel['Colocar doble caucho'];
-      const colocarCaucho = dataNivel['colocar caucho'];
-      const colocarComida = dataNivel['Colocar comida'];
-      const colocarCapuchon = dataNivel['Colocar capuchón'];
-      const ajustarCaucho = dataNivel['Ajustar caucho'];
-      const desplazamiento = dataNivel['Desplazamiento'];
-
-      // ⏱️ Tiempo BQ por ramo
-      tiempoBQPorNivel[nivel] =
-        (construccionProductoXT * numTallosPorRamo) +
-        corteRamo +
-        colocarCaucho +
-        colocarDobleCaucho +
-        colocarComida +
-        colocarCapuchon +
-        ajustarCaucho +
-        desplazamiento;
-
-      // ⏱️ Tiempo receta (s)
-      tiempoRecetaPorNivel[nivel] =
-        (tiempoBQPorNivel[nivel] * ramosPorReceta) +
-        (bajarFlorXTallo * tallosPorMesa) +
-        lecturaReceta +
-        (marcarCapuchon * ramosPorReceta);
-
-      // ⏱️ Tiempo receta (h)
-      tiempoRecetaHorasPorNivel[nivel] =
-        tiempoRecetaPorNivel[nivel] / 3600;
-
-      // ⚙️ Rendimiento colaborador
-      rendimientoColaboradorPorNivel[nivel] =
-        tiempoRecetaHorasPorNivel[nivel] > 0
-          ? tallosPorMesa / tiempoRecetaHorasPorNivel[nivel]
-          : 0;
-
-      // ⏱️ Tiempo total con suplementos (h)
-      tiempoTotalConSuplementosPorNivel[nivel] =
-        tiempoRecetaHorasPorNivel[nivel] * 1.15;
-
-      // ⚡ Rendimiento por hora (tallos)
-      rendimientoPorHoraPorNivel[nivel] =
-        tiempoTotalConSuplementosPorNivel[nivel] > 0
-          ? tallosPorNivel[nivel] / tiempoTotalConSuplementosPorNivel[nivel]
-          : 0;
-    });
-
-    // 🔝 Máximo tiempo total con suplementos
-    const maxTiempoTotalConSuplementos = Math.max(
-      ...Object.values(tiempoTotalConSuplementosPorNivel)
+    /* =====================================================
+     * 1️⃣ Buscar producto que INICIE con CB o BQ
+     * ===================================================== */
+    const productoKey = Object.keys(teData).find(key =>
+      key.startsWith(producto)
     );
 
-    const rendimientoPorHora = totalTallos / maxTiempoTotalConSuplementos;
+    if (!productoKey) {
+      throw new Error(`No existe producto que inicie con ${producto}`);
+    }
 
-    // 🔚 Resultado
+    /* =====================================================
+     * 2️⃣ Buscar cliente
+     * ===================================================== */
+    const clienteData = (teData as any)[productoKey]?.[cliente];
+
+    if (!clienteData) {
+      throw new Error(
+        `No hay datos para el cliente ${cliente} en el producto ${productoKey}`
+      );
+    }
+
+    /* =====================================================
+     * 3️⃣ Buscar número de tallos
+     * ===================================================== */
+    const dataBase = clienteData[String(NumTallos)];
+
+    if (!dataBase) {
+      throw new Error(
+        `No hay datos para ${productoKey} - ${cliente} - ${NumTallos} tallos`
+      );
+    }
+
+    /* =====================================================
+     * 4️⃣ Datos base desde JSON
+     * ===================================================== */
+    const numeroRamosJson = Number(dataBase['N° de ramos']);
+
+    const bajarFlorXTallo = Number(dataBase['Bajar la flor x tallo'] || 0);
+    const lecturaReceta = Number(dataBase['Lectura de la receta'] || 0);
+    const marcarCapuchon = Number(dataBase['Marcar capuchon und s'] || 0);
+    const construccionProductoXT = Number(dataBase['Construcción producto x T'] || 0);
+    const corteRamo = Number(dataBase['Corte ramo'] || 0);
+    const colocarCaucho = Number(dataBase['colocar caucho'] || 0);
+    const colocarComida = Number(dataBase['Colocar comida'] || 0);
+    const colocarCapuchon = Number(dataBase['Colocar capuchón'] || 0);
+    const ajustarCaucho = Number(dataBase['Ajustar caucho'] || 0);
+    const desplazamiento = Number(dataBase['Desplazamiento'] || 0);
+    const colocarDobleCaucho = Number(dataBase['Colocar doble caucho'] || 0);
+
+    /* =====================================================
+     * 5️⃣ Número de tallos (G16)
+     * ===================================================== */
+    const numeroTallos = TotalTallos / NumTallos;
+
+    /* =====================================================
+     * 6️⃣ Número de mesas (G17)
+     * ===================================================== */
+    const numeroMesas = numeroTallos / numeroRamosJson;
+
+    /* =====================================================
+     * 7️⃣ Tallos por mesa (G5)
+     * = G4 * G3
+     * ===================================================== */
+    const tallosPorMesa = numeroRamosJson * NumTallos;
+
+    /* =====================================================
+     * 8️⃣ Tiempo total por BQ (s)
+     * ===================================================== */
+    const tiempoTotalBQ =
+      (construccionProductoXT * NumTallos) +
+      corteRamo +
+      colocarCaucho +
+      colocarComida +
+      colocarCapuchon +
+      ajustarCaucho +
+      desplazamiento +
+      colocarDobleCaucho;
+
+    /* =====================================================
+     * 9️⃣ Tiempo total orden (s)
+     * ===================================================== */
+    const tiempoTotalOrden =
+      (
+        (TotalTallos * (bajarFlorXTallo + construccionProductoXT) +
+        numeroTallos * (
+          marcarCapuchon +
+          corteRamo +
+          colocarCaucho +
+          colocarComida +
+          colocarCapuchon +
+          ajustarCaucho +
+          desplazamiento +
+          colocarDobleCaucho
+        ) +
+        lecturaReceta * numeroMesas
+      ) / NumArmadores)*1.15;
+
+    /* =====================================================
+     * 🔟 Tiempo total orden (h)
+     * ===================================================== */
+    const tiempoTotalOrdenHoras = tiempoTotalOrden / 3600;
+
+    /* =====================================================
+     * 1️⃣1️⃣ Tiempo total con suplementos (h)
+     * ===================================================== */
+    const tiempoTotalConSuplementosHoras =
+      tiempoTotalOrdenHoras
+
+    /* =====================================================
+     * 1️⃣2️⃣ Rendimiento tallos / hora
+     * ===================================================== */
+    const rendimientoTallosHora =
+      tiempoTotalConSuplementosHoras > 0
+        ? TotalTallos / tiempoTotalConSuplementosHoras
+        : 0;
+
+    /* =====================================================
+     * 1️⃣3️⃣ Rendimiento colaborador (tallos / h)
+     * = Tallos por mesa / Tiempo total con suplementos
+     * ===================================================== */
+    const rendimientoColaboradorTallosHora =
+      tiempoTotalConSuplementosHoras > 0
+        ? tallosPorMesa / tiempoTotalConSuplementosHoras
+        : 0;
+
+    /* =====================================================
+     * 🔚 Resultado final
+     * ===================================================== */
     return {
-      totalRamos,
-      totalMesas,
+      productoSeleccionado: productoKey,
+      cliente,
+
+      TotalTallos,
+      NumTallos,
+      NumArmadores,
+
+      numeroRamosJson,
+      numeroTallos,
+      numeroMesas,
       tallosPorMesa,
-      tallosPorNivel,
-      ramosPorNivel,
-      tiempoBQPorNivel,
-      tiempoRecetaPorNivel,
-      tiempoRecetaHorasPorNivel,
-      rendimientoColaboradorPorNivel,
-      tiempoTotalConSuplementosPorNivel,
-      rendimientoPorHoraPorNivel,
-      maxTiempoTotalConSuplementos,
-      rendimientoPorHora
+
+      tiempoTotalBQ,                    // s
+      tiempoTotalOrden,                 // s
+      tiempoTotalOrdenHoras,            // h
+      tiempoTotalConSuplementosHoras,   // h
+
+      rendimientoTallosHora,
+      rendimientoColaboradorTallosHora
     };
   }
 }

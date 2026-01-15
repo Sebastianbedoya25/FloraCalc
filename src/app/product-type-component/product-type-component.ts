@@ -18,10 +18,7 @@ export class ProductTypeComponent implements OnInit {
 
   formData: any = {};
 
-  // 🆕 Resultado del cálculo
   result: any = null;
-
-  // 🆕 Control de visibilidad del formulario
   showForm = true;
 
   constructor(
@@ -45,49 +42,36 @@ export class ProductTypeComponent implements OnInit {
 
     try {
       this.result = this.calculatorService.calcularOrden({
-        totalTallos: Number(this.formData.TotalTallos),
-        numTallosPorRamo: Number(this.formData.NumTallos),
-        ramosPorReceta: Number(this.formData.RamosPorReceta),
-        mesasPorNivel: {
-          1: Number(this.formData.MesaPorNivel1),
-          2: Number(this.formData.MesaPorNivel2),
-          3: Number(this.formData.MesaPorNivel3)
-        },
-        producto: this.productType.trim().toUpperCase() as 'BQ' | 'CB',
-        cliente: this.clientType.trim()
+        TotalTallos: Number(this.formData.TotalTallos),
+        NumTallos: Number(this.formData.NumTallos),
+        NumArmadores: Number(this.formData.NumArmadores),
+        producto: this.productType.trim().toUpperCase(), // "CB" o "BQ"
+        cliente: this.clientType.trim().toUpperCase()
       });
 
-      // 🆕 Solo ocultamos el formulario si no hay errores
       this.showForm = false;
-
       console.log('📊 Resultado del cálculo:', this.result);
 
     } catch (error: any) {
-      // ❌ Mostrar alerta y quedarse en la misma ruta
       console.error('❌ Error en el cálculo:', error.message);
       alert(error.message);
-
-      // ⚠️ No hacemos showForm = false, así el formulario sigue visible
       this.result = null;
     }
   }
-
 
   onBack(): void {
     this.router.navigate(['/']);
   }
 
-  /**
- * Convierte un tiempo en horas decimales a "hh horas mm minutos ss segundos"
- * @param hours número en horas decimales
- */
   formatHoursToHMS(hours: number): string {
-    const totalSeconds = Math.floor(hours * 3600); // convertir a segundos
+    const totalSeconds = Math.floor(hours * 3600);
     const hh = Math.floor(totalSeconds / 3600);
     const mm = Math.floor((totalSeconds % 3600) / 60);
     const ss = totalSeconds % 60;
 
-    return `${hh.toString().padStart(2, '0')} horas, ${mm.toString().padStart(2, '0')} minutos y ${ss.toString().padStart(2, '0')} segundos`;
+    return `${hh.toString().padStart(2, '0')} horas, ${mm
+      .toString()
+      .padStart(2, '0')} minutos y ${ss.toString().padStart(2, '0')} segundos`;
   }
-
 }
+
